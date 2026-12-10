@@ -1,0 +1,67 @@
+
+body {
+    font-family: Georgia;
+    background-color: #edb380;
+    line-height: 1.5;
+    max-width: 950px;
+    margin: 24px auto;
+    padding: 0 18px;
+}
+img {
+    display: block;
+    margin: auto;
+}
+
+header { text-align: center; }
+h1 {
+    color: #ed5139;
+}
+nav {
+    background-color: #ed5139;
+    padding: 14px;
+    text-align: center;
+}
+nav a { color: black; margin: 0 20px; text-decoration: none; }
+
+.panel {
+    background-color: #ffbfb5;
+    border: 1px solid #ffbfb5;
+    padding: 20px;
+    margin-top: 18px;
+}
+
+.project-card {
+    background-color: #ffe4e0;
+    border: 1px solid #aac4d8;
+    padding: 14px;
+}
+.project-row { 
+    display: grid; 
+    gap: 24px; 
+    flex-wrap: wrap; 
+}
+
+.project-card { flex: 1 1 240px; }
+
+img { max-width: 100%; height: auto; }
+
+@media (max-width: 600px) {
+  nav a {
+    display: block;
+    margin: 6px 0;
+  }
+  .project-row { display: block; }
+  .project-card { margin-bottom: 12px; }
+}
+
+.about {
+    font-family: Georgia;
+    text-align: center
+   
+   
+}
+
+li {
+    margin: 10px 0;
+}
+
